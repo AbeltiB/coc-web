@@ -1,0 +1,61 @@
+{
+  "app": {
+    "name": "COC Platform",
+    "tagline": "National Digital Driver Certification & Licensing"
+  },
+  "auth": {
+    "login": "Login",
+    "logout": "Logout",
+    "phoneNumber": "Phone Number",
+    "enterOtp": "Enter OTP",
+    "sendOtp": "Send OTP",
+    "verifyOtp": "Verify",
+    "otpSentTo": "OTP sent to {phone}",
+    "otpExpires": "Expires in {seconds}s",
+    "invalidOtp": "Invalid or expired OTP. Please try again."
+  },
+  "candidate": {
+    "register": "Register",
+    "dashboard": "My Dashboard",
+    "status": "Status",
+    "licenseClass": "License Class",
+    "trainingHours": "Training Hours",
+    "bookExam": "Book Exam",
+    "examHistory": "Exam History",
+    "certificate": "Certificate"
+  },
+  "exam": {
+    "theory": "Theory Exam",
+    "practical": "Practical Exam",
+    "scheduled": "Scheduled",
+    "inProgress": "In Progress",
+    "passed": "Passed",
+    "failed": "Failed",
+    "score": "Score",
+    "passingScore": "Passing Score"
+  },
+  "certificate": {
+    "number": "Certificate Number",
+    "validFrom": "Valid From",
+    "validUntil": "Valid Until",
+    "status": "Status",
+    "verify": "Verify Certificate",
+    "qrScan": "Scan QR Code to verify"
+  },
+  "nav": {
+    "home": "Home",
+    "candidates": "Candidates",
+    "exams": "Exams",
+    "certificates": "Certificates",
+    "settings": "Settings",
+    "audit": "Audit Log"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "noData": "No data available"
+  }
+}

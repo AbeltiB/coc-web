@@ -1,0 +1,61 @@
+{
+  "app": {
+    "name": "COC መድረክ",
+    "tagline": "ብሔራዊ ዲጂታል የሹፌር ምስክርነት እና ፍቃድ"
+  },
+  "auth": {
+    "login": "ግባ",
+    "logout": "ውጣ",
+    "phoneNumber": "ስልክ ቁጥር",
+    "enterOtp": "ኮድ አስገባ",
+    "sendOtp": "ኮድ ላክ",
+    "verifyOtp": "አረጋጋጥ",
+    "otpSentTo": "ኮድ ወደ {phone} ተልኳል",
+    "otpExpires": "ፈቃድ ጊዜ {seconds}ሰ",
+    "invalidOtp": "ኮዱ ትክክለኛ አይደለም ወይም ጊዜ አልፏል።"
+  },
+  "candidate": {
+    "register": "ተመዝገብ",
+    "dashboard": "የእኔ ዳሽቦርድ",
+    "status": "ሁኔታ",
+    "licenseClass": "የፍቃድ ምድብ",
+    "trainingHours": "የስልጠና ሰዓታት",
+    "bookExam": "ፈተና ይያዙ",
+    "examHistory": "የፈተና ታሪክ",
+    "certificate": "ሰርቲፊኬት"
+  },
+  "exam": {
+    "theory": "የቲዎሪ ፈተና",
+    "practical": "የተግባር ፈተና",
+    "scheduled": "ታቅዷል",
+    "inProgress": "በሂደት ላይ",
+    "passed": "አልፏል",
+    "failed": "አልፍሎ አልተሳካም",
+    "score": "ውጤት",
+    "passingScore": "ማለፊያ ውጤት"
+  },
+  "certificate": {
+    "number": "የሰርቲፊኬት ቁጥር",
+    "validFrom": "ከ",
+    "validUntil": "እስከ",
+    "status": "ሁኔታ",
+    "verify": "ሰርቲፊኬት አረጋጋጥ",
+    "qrScan": "ለማረጋገጥ QR ኮድ ቃኝ"
+  },
+  "nav": {
+    "home": "መነሻ",
+    "candidates": "ተፈታኞች",
+    "exams": "ፈተናዎች",
+    "certificates": "ሰርቲፊኬቶች",
+    "settings": "ቅንብሮች",
+    "audit": "ኦዲት መዝገብ"
+  },
+  "common": {
+    "save": "አስቀምጥ",
+    "cancel": "ሰርዝ",
+    "loading": "በመጫን ላይ...",
+    "error": "ስህተት ተፈጥሯል",
+    "success": "ተሳክቷል",
+    "noData": "ምንም ዳታ የለም"
+  }
+}
