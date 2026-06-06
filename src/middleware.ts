@@ -10,11 +10,13 @@ const intlMiddleware = createMiddleware({
 
 const protectedPaths = ['/candidate', '/gov', '/school', '/admin', '/audit'];
 
+const DEV_BYPASS_AUTH = process.env.NODE_ENV === 'development';
+
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
   const isProtected = protectedPaths.some((p) => pathname.includes(p));
-  if (isProtected) {
+  if (isProtected && !DEV_BYPASS_AUTH) {
     const token = request.cookies.get('access_token')?.value;
     if (!token) {
       const loginUrl = new URL('/login', request.url);
